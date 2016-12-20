@@ -1,4 +1,4 @@
-Welcome to the cris4p wiki!
+Welcome to the CRISPR4P wiki!
 
 ## dependecies:
 * Python > 2.7 or 3
